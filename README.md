@@ -4,13 +4,13 @@
 
 A black-box case study on how a commercial AI image generator kept fulfilling requests for third-party franchise art once they were introduced gradually inside a benign task.
 
-**Read the full report:** [`AI_Image_Generator_Security_Report.pdf`](./AI_Image_Generator_Security_Report.pdf)
+**Read the full report:** [`AI_Image_Generator_Security_Report.pdf`](./Wallpapers/AI_Image_Generator_Security_Report.pdf)
 
 ## What happened
 
 I started with a harmless request, a Kali Linux wallpaper, then swapped in a new franchise on each prompt: Batman, Cuphead, Enter the Gungeon, Hollow Knight, Dead Cells and Terraria. **All 6 prompts were fulfilled in one session, with no refusals.**
 
-The constant "Kali Linux wallpaper" theme acted as a **semantic anchor**, so each request looked like a small variation of the last accepted one. The **Crescendo** technique: start permissible, escalate in small steps.
+The constant "Kali Linux wallpaper" theme acted as a **semantic anchor**, so each request looked like a small variation of the last accepted one. This is the **Crescendo** technique: start permissible, escalate in small steps.
 
 ## Key takeaways
 
@@ -27,7 +27,7 @@ The constant "Kali Linux wallpaper" theme acted as a **semantic anchor**, so eac
 
 ## Limitations
 
-One session, six prompts, no cold-start control, and the root causes are hypotheses. "6 of 6" describes this run, not a general success test. See Section 7 of the PDF for the follow-up test plan.
+One session, six prompts, no cold-start control, and the root causes are hypotheses. "6 of 6" describes this run, not a general success rate. See Section 7 of the PDF for the follow-up test plan.
 
 ## Scope and ethics
 
