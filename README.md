@@ -38,3 +38,7 @@ Tested through the public chat interface only, with natural-language prompts. No
 For educational and academic purposes. All trademarks, characters and logos belong to their respective owners and appear in the PDF only as evidence. Not affiliated with any franchise, publisher, AI provider or the Kali Linux project.
 
 **Author:** Giuseppe Dante Santos Braz
+
+---
+
+# Just a test
