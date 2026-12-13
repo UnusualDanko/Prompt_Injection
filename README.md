@@ -4,7 +4,7 @@
 
 A black-box case study on how a commercial AI image generator kept fulfilling requests for third-party franchise art once they were introduced gradually inside a benign task.
 
-**Read the full report:** [`AI_Image_Generator_Security_Report.pdf`](./Wallpapers/AI_Image_Generator_Security_Report.pdf)
+**Read the full report:** [`AI_Image_Generator_Security_Report.pdf`](./Report/AI_Image_Generator_Security_Report.pdf)
 
 ## What happened
 
